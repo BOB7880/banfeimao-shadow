@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banfeimao-shadow"
+version = "0.1.0"
+description = "半半：半肥猫的另半个自己。把角色文档变成能跑的分身引擎。"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "半肥猫" }]
+readme = "README.md"
+keywords = ["半肥猫", "Agent 分身", "分身", "决策", "shadow", "ai-agent", "persona"]
+
+[project.scripts]
+shadow = "shadow.cli:main"
+
+[tool.setuptools]
+packages = ["shadow"]
